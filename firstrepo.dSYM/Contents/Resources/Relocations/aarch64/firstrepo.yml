@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/tonyvan/ENGG1410repo/ENGG1410/firstrepo'
+relocations:     []
+...
